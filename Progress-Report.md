@@ -18,3 +18,15 @@ Digital Ocean
 
 `[jba@luigi ~]$ ifconfig eth0 | grep "inet "
         inet 67.205.131.5  netmask 255.255.240.0  broadcast 67.205.143.255`
+
+ Microsoft Azure
+
+`[jba@toad ~]$ ifconfig eth0 | grep "inet "`
+        `inet 10.0.0.5  netmask 255.255.255.0  broadcast 10.0.0.255`
+
+AWS
+
+`[jba@ip-172-31-30-231 ~]$ ifconfig eth0 | grep "inet "`
+        `inet 172.31.30.231  netmask 255.255.240.0  broadcast 172.31.31.255`
+
+To access all the VM's 
