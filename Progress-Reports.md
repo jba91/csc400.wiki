@@ -5,7 +5,7 @@
 
 ## 2017-Nov-24
 
-*started to codeusing a SQLite database instead of a text file to hold the IP data
+* started to codeusing a SQLite database instead of a text file to hold the IP data
 * clients can fetch the database and then decide themselves how to use the list of IP addresses - use the entire list, only use the last 30 days worth of data, etc
 *configured /etc/logrotate.conf to rotate /var/log/messages yearly instead of weekly (for testing)
 *transferring the file using sockets in Python successfully, may try to incorporate some kind of encryption for the file
