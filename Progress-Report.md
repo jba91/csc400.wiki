@@ -3,8 +3,8 @@
 
    *  After running the VM's for about a month, I stopped collecting data. I believe I have enough web server and firewall logs to make some conclusions.
    *  Running cowrie proved to be a problem as the cowrie daemon died on a few occasions - I am assuming because of the activity performed by people logging into the honeypot. Also, the Azure VM appears to have been compromised. I am assuming it was done through cowrie as there is nothing else open to internet, only cowrie on port 22 Apache on port 80. Apache only serves up a simple HTML page so it is unlikely that was exploited. The Azure VM was the one compromised - when I checked the Azure console, it showed that the VM transferred 80GB worth of data over the last 8 hours! Also, I was unable to ssh into the server. I immediately shut it down and rebuilt it from scratch. At that point, I disabled cowrie on the other VM's as well and decided to just use the data captured up until that point.
-*     Some important differences between how the cloud providers configure their VMs:
-*         Digital Ocean has no packer filtering layer in front of the VM It is up to you to secure the host. The host also has a routeable IP address. In our case, 67.205.131.5.
+* Some important differences between how the cloud providers configure their VMs:
+* Digital Ocean has no packer filtering layer in front of the VM It is up to you to secure the host. The host also has a routeable IP address. In our case, 67.205.131.5.
 *         Azure also gives you a routable IP address (40.71.181.69) but provides a filtering layer between your vm and the internet.
         * The AWS VM is accessed via a routable IP (54.210.92.8) but the actual VM has a non-routable IP addresses (172.31.30.231) with some kind of NAT (Network Address Translation) layer that protects your host. Interestingly, the AWS VM received more than double the HTTP traffic as the other two providers. This suggests that AWS IP's are a greater target than Digital Ocean or Azure.
 
