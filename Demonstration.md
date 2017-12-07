@@ -36,6 +36,10 @@ At 6:30AM, the database file is opened and any new IP's are added to Firewalld f
 30 06 * * * root /usr/local/sbin/update_fw.py
 ```
 
+On the client, to see the IP's in the blacklist:
+```
+# ipset list blacklist
+```
 
 
 
