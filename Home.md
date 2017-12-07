@@ -6,6 +6,11 @@ After analyzing the results and seeing all of the hostile activity thrown at the
 I decided to create a database of hostile IP's and distribute it to clients who would then automatically deny traffic originating from these IP addresses. The programs I wrote serve as an **Intrusion Prevention System** suitable for any host running Linux and Firewalld (which is most modern Linux systems).
 
 # Use Cases
+There are many steps you can take to harden a system that will be on the internet - run the latest version of your operating system, regularly patch the system, use a firewall to limit remote logins except from a limited set of IP's, force users to use ssh keys (disable password authentication), disable root logins,...
+
+Despite following these and other best practices, a public server is still vulnerable to attack. If you are running a public web server, for example, you must allow access to TCP ports 80 (HTTP) and 443 (HTTPS). Any weakness in your web software will be exploited. Is there a way to minimize your exposure to known hostile parties?
+
+My project centers around creating a HoneyPot that does nothing but harvest hostile IP addresses. These addresses are then distributed to clients who 
 
 If you created a web server, ports 80 and 443 would necessarily be allowed through the firewall so the world could access your site. Instead of allowing known hostile IP addresses to continually probe and try to break into your site, you could install the Python client program and dynamically block known hostile IP addresses.
 
