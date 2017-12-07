@@ -34,10 +34,10 @@ In /etc/sshd/sshd_config:
  PasswordAuthentication no`
 
 ## Change default ssh port
-For some security by obscurity I changed the default ssh TCP port:In /etc/ssh/sshd_config, we changed `Port 22` to `Port 45678`
+For some security by obscurity I changed the default ssh TCP port:In /etc/ssh/sshd_config, I changed `Port 22` to `Port 45678`
 
 ## Configure ssh for each user
-Since we only allow ssh key authentication, we installed our ssh public keys on the honeypot. Public keys are installed in ~./ssh/authorized_keys
+Since only ssh key authentication is allowed, I installed my ssh public keys on the honeypot. Public keys are installed in ~./ssh/authorized_keys
 
 `$ cat /home/jba/.ssh/authorized_keys`
 
