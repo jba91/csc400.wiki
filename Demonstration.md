@@ -15,7 +15,8 @@ Oct 15 15:31:18 luigi kernel: FINAL_REJECT: IN=eth0 OUT= MAC=76:db:31:2d:76:4c:c
 REC=0x00 TTL=245 ID=64663 PROTO=TCP SPT=48719 DPT=445 WINDOW=1024 RES=0x00 SYN URGP=0
 ```
 I added the following in /etc/crontab to generate a new list of hostile IP's at 3:00AM every day:
-```00 03 * * * root /usr/local/sbin/get_ips.sh
+```
+00 03 * * * root /usr/local/sbin/get_ips.sh
 ```
 
 
