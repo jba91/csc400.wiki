@@ -1,7 +1,7 @@
 # Overview
-My project originally was intended to compare the security of (3) different cloud providers - AWS, Azure and Digital Ocean. The Apache web server and the SSH HoneyPot Cowrie were installed on Linux VM's on each cloud provider and the data was analyzed. 
+My project originally was intended to compare the security of (3) different cloud providers - AWS, Azure and Digital Ocean. The Apache web server and the SSH HoneyPot Cowrie were installed on Linux VMs on each cloud provider and the data was analyzed. 
 
-After analyzing the results and seeing all of the hostile activity thrown at the VM's, I decided to use these HoneyPots as a way to harvest hostile IP addresses. There were no DNS entries associated with these VM's. No one had any reason to access the web servers running on these hosts other than try to break into them. 
+After analyzing the results and seeing all of the hostile activity thrown at the VMs, I decided to use these HoneyPots as a way to harvest hostile IP addresses. There were no DNS entries associated with these VMs. No one had any reason to access the web servers running on these hosts other than try to break into them. 
 
 I decided to create a database of hostile IP's and distribute it to clients who would then automatically deny traffic originating from these IP addresses. The programs I wrote serve as an **Intrusion Prevention System** suitable for any host running Linux and Firewalld (which is most modern Linux systems).
 
