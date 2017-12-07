@@ -49,16 +49,17 @@ My goals this week are to investigate the best ways to analyze the three sets of
     firewalld denials
 
 I need to figure out how to graphically represent the data to simplify comparing the three providers.
-Stumbling Blocks
 
-Discuss any stumbling blocks you are currently facing with respect to meeting short-term project objectives.
+## Stumbling Blocks
+
+## Discuss any stumbling blocks you are currently facing with respect to meeting short-term project objectives.
 
     I am planning to use Python to parse and graph the output. I do have to analyze the logs to see how to group the various attacks and make them graphable. I will probably try to make a text report first.
     Currently using a shell script to extract the firewalls denials, this seems much easier than doing the same in Python but I will try converting the shell script to Python
     using sockets in Python to transfer the IP list, this is not encrypted
 
-Describe progress
+## Describe progress
 
-Which currently best describes your progress towards meeting project milestones?
+## Which currently best describes your progress towards meeting project milestones?
 
 This project required a lot of time to create an environment that was able to collect data. I had to purchase accounts at each provider, create the VM's, install the honeypot software, configure the web server and firewall to log output. Now that I am mostly done with that and have it all documented, I am in a good position to start actually analyzing the data captured.
