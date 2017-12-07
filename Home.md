@@ -10,13 +10,9 @@ There are many steps you can take to harden a system that will be on the interne
 
 Despite following these and other best practices, a public server is still vulnerable to attack. If you are running a public web server, for example, you must allow access to TCP ports 80 (HTTP) and 443 (HTTPS). Any weakness in your web software will be exploited. Is there a way to minimize your exposure to known hostile parties?
 
-My project centers around creating a HoneyPot that does nothing but harvest hostile IP addresses. These addresses are then distributed to clients who 
+My project centers around a HoneyPot that does nothing but harvest hostile IP addresses. These addresses are essentially a *blacklist* that can be distributed to clients. My solution consists of a set of Python programs that automatically creates and updates this blacklist and distributes it to clients. On the client side, the firewalls are automatically updated to deny traffic from these hostile IP's.
 
-If you created a web server, ports 80 and 443 would necessarily be allowed through the firewall so the world could access your site. Instead of allowing known hostile IP addresses to continually probe and try to break into your site, you could install the Python client program and dynamically block known hostile IP addresses.
-
-You could create several HoneyPot servers on different providers that did nothing but harvest these known attacking IP addresses and then feed those IP's to your web servers. This would add another layer of protection to your web services. It will also cut down on the amount of work the servers do. Instead of processing these requests, Firewalld blocks them before the Apache does not have to do any work servicing the request.
-
-In short, this is a cheap and easy way to improve the security of web services.
+In short, I have developed a cheap and easy way to vastly improve the security of hosts exposed to the internet.
 
 # Table of Contents
 [Progress Report](https://github.com/jba91/csc400/wiki/Progress-Report)
