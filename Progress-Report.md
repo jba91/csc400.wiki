@@ -7,8 +7,8 @@
 *    SQLite does not require a database server, stored the db in a file
 *    transfer this db file to the client machine(s)
 *    create a development environment using Virtualbox so I can test the Python programs
-*        create test HoneyPot vm
-*       create test client vm
+*    create test HoneyPot vm
+*    create test client vm
 
 
 ## 2017-Nov-01
