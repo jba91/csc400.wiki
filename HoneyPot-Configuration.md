@@ -39,4 +39,7 @@ For some security by obscurity I changed the default ssh TCP port:In /etc/ssh/ss
 ## Configure ssh for each user
 Since we only allow ssh key authentication, we installed our ssh public keys on the honeypot. Public keys are installed in ~./ssh/authorized_keys
 
-`$`
+`$ cat /home/jba/.ssh/authorized_keys`
+
+`sh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXlYljY4eKMqh2hFGzHFXhYmPAMq8YAy31tX29MIg9+YlqYZRT04oAoklSTiCZ855PRkBa3i9JqtL/nQbwazxpjnjJm+dVd+5eLsToqkGxT4MJKIvZ+i9e+Al4mSbDEjRC8ewSOiFjdwncbOEuv6EdEB5KJrrptqnd9LfJc++j+DCPEFSeWlFIo7mDrxT9rCVobFH8zgs/GULS3x0dtdwSV7NM27zggCw63j7hYvyT1ID21hhIvh4qb/wyZXSiw0b7TWDewZU43ZdSTp+cQBvvJ9NdcQnRqiDk1QHaajb0XH7XzIVKCgkGsXfYVc0wERLtp/Vwr2QCwwJOwA+jooZ7 jba@Frosty
+`
