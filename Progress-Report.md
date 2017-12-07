@@ -1,3 +1,17 @@
+## 2017-Oct-22
+
+    * the Azure vm appears to have been compromised
+       *  Azure and AWS have firewalls in front of the vm's ← show console
+        * see Azure firewall
+   *  may have opened up access to port 45678, or httpd was comprimised? not sure
+        * new Azure vm created
+
+* looking at using Decision Tree Analysis and Regression using the honeypot logs as training data * several updates to the wiki - updated “System Setup” page with additional information
+
+## Applying Data Science Techniques to Logs
+*  [data_science_notes](https://github.com/jba91/csc400/wiki/Data_Science_Notes)
+
+
 ###  2017-Oct-14
 
 Response to Feedback
