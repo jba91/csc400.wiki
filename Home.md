@@ -5,6 +5,9 @@ After analyzing the results and seeing all of the hostile activity thrown at the
 
 I decided to create a database of hostile IP's and distribute it to clients who would then automatically deny traffic originating from these IP addresses. The programs I wrote serve as an **Intrusion Prevention System** suitable for any host running Linux and Firewalld, which is most modern Linux systems.
 
+![](https://raw.githubusercontent.com/jba91/csc400/master/dia1.png)
+
+
 # Use Cases
 There are many steps you can take to harden a system that will be on the internet - run the latest version of your operating system, regularly patch the system, use a firewall to limit remote logins except from a limited set of IP's, force users to use ssh keys (disable password authentication), disable root logins, etc.
 
