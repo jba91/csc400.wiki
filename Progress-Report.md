@@ -1,3 +1,15 @@
+## 2017-Nov-09
+
+    * met with Dr. Antonios on the status of the project
+*     discussed the analysis of the HTTP logs from AWStats
+*     discussed client software to automatically blacklist IP's harvest from the honeypot
+*     figure out how to extract the IP's from the firewall denials in /var/log/messages and store them in a SQLite database - create a Python script
+*     SQLite does not require a database server, stored the db in a file
+*     transfer this db file to the client machine(s)
+*     create a development environment using Virtualbox so I can test the Python programs
+*         create test HoneyPot vm
+*         create test client vm
+
 
 ## 2017-Nov-01
 
@@ -30,11 +42,11 @@
 
 ## 2017-Oct-22
 
-    * the Azure vm appears to have been compromised
-       *  Azure and AWS have firewalls in front of the vm's ← show console
-        * see Azure firewall
-   *  may have opened up access to port 45678, or httpd was comprimised? not sure
-        * new Azure vm created
+    *the Azure vm appears to have been compromised
+       *Azure and AWS have firewalls in front of the vm's ← show console
+        *see Azure firewall
+   * may have opened up access to port 45678, or httpd was comprimised? not sure
+        *new Azure vm created
 
 * looking at using Decision Tree Analysis and Regression using the honeypot logs as training data * several updates to the wiki - updated “System Setup” page with additional information
 
