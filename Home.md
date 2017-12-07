@@ -6,7 +6,7 @@ After analyzing the results and seeing all of the hostile activity thrown at the
 I decided to create a database of hostile IP's and distribute it to clients who would then automatically deny traffic originating from these IP addresses. The programs I wrote serve as an **Intrusion Prevention System** suitable for any host running Linux and Firewalld, which is most modern Linux systems.
 
 # Use Cases
-There are many steps you can take to harden a system that will be on the internet - run the latest version of your operating system, regularly patch the system, use a firewall to limit remote logins except from a limited set of IP's, force users to use ssh keys (disable password authentication), disable root logins,...
+There are many steps you can take to harden a system that will be on the internet - run the latest version of your operating system, regularly patch the system, use a firewall to limit remote logins except from a limited set of IP's, force users to use ssh keys (disable password authentication), disable root logins, etc.
 
 Despite following these and other best practices, a public server is still vulnerable to attack. If you are running a public web server, for example, you must allow access to TCP ports 80 (HTTP) and 443 (HTTPS). Any weakness in your web software will be exploited. Is there a way to minimize your exposure to known hostile parties?
 
