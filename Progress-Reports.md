@@ -1,3 +1,17 @@
+## 2017-Nov-26
+
+* improved the get_ips.sh shell script
+
+
+## 2017-Nov-24
+
+*started to codeusing a SQLite database instead of a text file to hold the IP data
+* clients can fetch the database and then decide themselves how to use the list of IP addresses - use the entire list, only use the last 30 days worth of data, etc
+*configured /etc/logrotate.conf to rotate /var/log/messages yearly instead of weekly (for testing)
+*transferring the file using sockets in Python successfully, may try to incorporate some kind of encryption for the file
+*the server program that shares the IP list is multithreaded now - can handle more than one connection at a time
+*I attempted to create a Python program that would simulate connections from random IP's but for some reason Firewalld on the HoneyPot would not log the denials - maybe it somehow knows they packets have spoofed source IP's? I wanted to simulate the internet traffic on my own VM's but will just use the Digital Ocean VM for testing since I could not make this work.
+
 ## 2017-Nov-15
    * created the shell script that gathers up all the hostile IP addresses from the firewalld log
 *  writes Month/Day/Time/IP address to /tmp/hostile_ip_list.txt
