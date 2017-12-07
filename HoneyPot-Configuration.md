@@ -2,16 +2,16 @@ The HoneyPot is a vanilla CentOS7 installation installed on a Digital Ocean Drop
 ## Updated the Operating System
 Use yum to apply all patches to CentOS:
 
-`yum update`
+`# yum update`
 
 ## Create User Account
 
 Use the Linux command useradd to create my user account and home directory
 
-`useradd -d /home/jba -c "Jonathan Aliwalas" -m jba`
+`# useradd -d /home/jba -c "Jonathan Aliwalas" -m jba`
 
-`grep wheel /etc/group
-wheel:x:10:jba`
+`# grep wheel /etc/group
+wheel:x:10:centos,jba`
 
 and uncomment the following in /etc/sudoers(edit via /sbin/visudo)
 
@@ -41,7 +41,7 @@ Since we only allow ssh key authentication, we installed our ssh public keys on 
 
 `$ cat /home/jba/.ssh/authorized_keys`
 
-`sh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXlYljY4eKMqh2hFGzHFXhYmPAMq8YAy31tX29MIg9+YlqYZRT04oAoklSTiCZ855PRkBa3i9JqtL/nQbwazxpjnjJm+dVd+5eLsToqkGxT4MJKIvZ+i9e+Al4mSbDEjRC8ewSOiFjdwncbOEuv6EdEB5KJrrptqnd9LfJc++j+DCPEFSeWlFIo7mDrxT9rCVobFH8zgs/GULS3x0dtdwSV7NM27zggCw63j7hYvyT1ID21hhIvh4qb/wyZXSiw0b7TWDewZU43ZdSTp+cQBvvJ9NdcQnRqiDk1QHaajb0XH7XzIVKCgkGsXfYVc0wERLtp/Vwr2QCwwJOwA+jooZ7 jba@Frosty`
+`ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXlYljY4eKMqh2hFGzHFXhYmPAMq8YAy31tX29MIg9+YlqYZRT04oAoklSTiCZ855PRkBa3i9JqtL/nQbwazxpjnjJm+dVd+5eLsToqkGxT4MJKIvZ+i9e+Al4mSbDEjRC8ewSOiFjdwncbOEuv6EdEB5KJrrptqnd9LfJc++j+DCPEFSeWlFIo7mDrxT9rCVobFH8zgs/GULS3x0dtdwSV7NM27zggCw63j7hYvyT1ID21hhIvh4qb/wyZXSiw0b7TWDewZU43ZdSTp+cQBvvJ9NdcQnRqiDk1QHaajb0XH7XzIVKCgkGsXfYVc0wERLtp/Vwr2QCwwJOwA+jooZ7 jba@Frosty`
 
 Note the permissions on the directory and ssh files:
 `$ ls -ld /home/jba/.ssh/
@@ -65,3 +65,5 @@ I did this on the Honeypot and for the clients
 `$ sudo yum -y install python36u-pip`
 
 `$ sudo yum -y install python36u-devel`
+
+Next: [Firewalld Configuration](https://github.com/jba91/csc400/wiki/Configure-Firewalld)
