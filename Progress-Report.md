@@ -1,14 +1,14 @@
 ## 2017-Nov-09
 
-    * met with Dr. Antonios on the status of the project
-*     discussed the analysis of the HTTP logs from AWStats
-*     discussed client software to automatically blacklist IP's harvest from the honeypot
-*     figure out how to extract the IP's from the firewall denials in /var/log/messages and store them in a SQLite database - create a Python script
-*     SQLite does not require a database server, stored the db in a file
-*     transfer this db file to the client machine(s)
-*     create a development environment using Virtualbox so I can test the Python programs
-*         create test HoneyPot vm
-*         create test client vm
+* met with Dr. Antonios on the status of the project
+* discussed the analysis of the HTTP logs from AWStats
+*    discussed client software to automatically blacklist IP's harvest from the honeypot
+*    figure out how to extract the IP's from the firewall denials in /var/log/messages and store them in a SQLite database - create a Python script
+*    SQLite does not require a database server, stored the db in a file
+*    transfer this db file to the client machine(s)
+*    create a development environment using Virtualbox so I can test the Python programs
+*        create test HoneyPot vm
+*       create test client vm
 
 
 ## 2017-Nov-01
