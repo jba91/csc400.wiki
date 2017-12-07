@@ -15,7 +15,7 @@ $ sudo firewall-cmd --get-active-zones
 ```
 
 ## Remove unneeded rules
-Remove dhcpv6-client rule since we do not need it: 
+Remove dhcpv6-client rule since it is not used: 
 ```
 $ sudo firewall-cmd --zone=public --list-services 
 $ sudo firewall-cmd --zone=public --remove-service=dhcpv6-client
@@ -23,7 +23,7 @@ $ sudo firewall-cmd --zone=public --list-services
 ```
 
 ## Allow ssh to port 45678
-Since we are running sshd on TCP port 45678, allow my Comcast cable modem and also the SCSU network to access the HoneyPot: 
+Since sshd is running on TCP port 45678, allow my Comcast cable modem and also the SCSU network to access the HoneyPot: 
 ```
 $ sudo firewall-cmd --permanent --zone=public --add-rich-rule 'rule family="ipv4" source address="73.4.70.15/32" port port="45678" protocol="tcp" accept'
 $ sudo firewall-cmd --permanent --zone=public --add-rich-rule 'rule family="ipv4" source address="149.152.0.0/16" port port="45678" protocol="tcp" accept'
@@ -77,10 +77,10 @@ $ sudo systemctl restart firewalld
 ```
 
 ## Denying an IP on the fly
-We initially used the following method for blocking an IP address using Firewalld:
+I initially used the following method for blocking an IP address using Firewalld:
 ```
 # firewall-cmd --zone=drop --add-source=IPADDR/32
 ```
-We ended up using ipset instead of this method as it was much more robust. This approach is detailed on the [IPSet](link to ipset) page.
+but ended up using ipset instead of this method as it was much more robust. This approach is detailed on the [IPSet](link to ipset) page.
 
 Next: [Client Configuration](https://github.com/jba91/csc400/wiki/Client-Configuration)
