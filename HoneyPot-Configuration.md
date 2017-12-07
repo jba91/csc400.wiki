@@ -10,10 +10,23 @@ Use the Linux command useradd to create my user account and home directory
 
 `useradd -d /home/jba -c "Jonathan Aliwalas" -m jba`
 
+`grep wheel /etc/group
+wheel:x:10:jba`
 
-## Installed my ssh public key in /home/jba/.ssh/authorized_keys
-`chmod 600 /home/jba/.ssh/authorized_keys`
+and uncomment the following in /etc/sudoers(edit via /sbin/visudo)
 
-## Lockdown access
+`wheel ALL=(ALL)   ALL`
+
+## Installed my ssh public key 
+`$ mkdir /home/jba/.ssh`
+`touch /home/jba/.ssh/authorized_keys`
+
+## Lockdown access in /home/jba/.ssh/authorized_keys
+
+`$ chmod 700 /home/jba/.ssh/`
+`$ chmod 600 /home/jba/.ssh/authorized_keys`
+
+
+
 
 ##  Disable root login in sshd
