@@ -10,15 +10,15 @@
 
 ### Change to my original mission
 
-    * After closely investigating the logs from the Cowrie honeypots, web server and firewall, I've decided to develop a solution for dynamically blocking hostile IP addresses. Since the honeypots are not advertised anywhere, any traffic to them can assumed to be hostile. That is, anyone trying to ssh into any of these VM's is trolling for a machine to break into.
+*    After closely investigating the logs from the Cowrie honeypots, web server and firewall, I've decided to develop a solution for dynamically blocking hostile IP addresses. Since the honeypots are not advertised anywhere, any traffic to them can assumed to be hostile. That is, anyone trying to ssh into any of these VM's is trolling for a machine to break into.
 *     I have started writing a Python program that will monitor Firewalld rejections on a honeypot and communicate the offending IP's to a client. I am limiting myself to Linux clients only.
-*     A linux host running the Python client will be notified of a denial on the honeypot and then dynamically add a rule in its own Firewalld configuration to proactively block that IP.
+*      A linux host running the Python client will be notified of a denial on the honeypot and then dynamically add a rule in its own Firewalld configuration to proactively block that IP.
 
-*     Analyze the Firewall logs
-*     Work on a python program
-*         How can we authenticate the clients?
-*         Use SSL for encrypted sessions?
-*         Use Python sockets for the communication between client and server?
+ *    Analyze the Firewall logs
+ *     Work on a python program
+  *         How can we authenticate the clients?
+  *         Use SSL for encrypted sessions?
+  *         Use Python sockets for the communication between client and server?
 
 
 
