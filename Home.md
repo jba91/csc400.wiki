@@ -16,4 +16,4 @@ My project centers around a HoneyPot that does nothing but harvest hostile IP ad
 
 In short, I have developed a cheap and easy way to vastly improve the security of hosts exposed to the internet.
 
-Next: [architecture](https://github.com/jba91/csc400/wiki/Architecture)
+Next: [Architecture](https://github.com/jba91/csc400/wiki/Architecture)
