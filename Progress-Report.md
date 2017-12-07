@@ -4,7 +4,7 @@
 * discussed the analysis of the HTTP logs from AWStats
 *    discussed client software to automatically blacklist IP's harvest from the honeypot
 *    figure out how to extract the IP's from the firewall denials in /var/log/messages and store them in a SQLite database - create a Python script
-*    SQLite does not require a database server, stored the db in a file
+*    [SQLite](https://www.sqlite.org/) does not require a database server, stored the db in a file
 *    transfer this db file to the client machine(s)
 *    create a development environment using Virtualbox so I can test the Python programs
 *    create test HoneyPot vm
@@ -49,10 +49,6 @@
         *new Azure vm created
 
 * looking at using Decision Tree Analysis and Regression using the honeypot logs as training data * several updates to the wiki - updated “System Setup” page with additional information
-
-## Applying Data Science Techniques to Logs
-*  [data_science_notes](https://github.com/jba91/csc400/wiki/Data_Science_Notes)
-
 
 ##  2017-Oct-14
 
