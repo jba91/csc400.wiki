@@ -54,9 +54,9 @@ I need to figure out how to graphically represent the data to simplify comparing
 
 ## Discuss any stumbling blocks you are currently facing with respect to meeting short-term project objectives.
 
-    I am planning to use Python to parse and graph the output. I do have to analyze the logs to see how to group the various attacks and make them graphable. I will probably try to make a text report first.
-    Currently using a shell script to extract the firewalls denials, this seems much easier than doing the same in Python but I will try converting the shell script to Python
-    using sockets in Python to transfer the IP list, this is not encrypted
+   * I am planning to use Python to parse and graph the output. I do have to analyze the logs to see how to group the various attacks and make them graphable. I will probably try to make a text report first.
+*      Currently using a shell script to extract the firewalls denials, this seems much easier than doing the same in Python but I will try converting the shell script to Python
+*     using sockets in Python to transfer the IP list, this is not encrypted
 
 ## Describe progress
 
