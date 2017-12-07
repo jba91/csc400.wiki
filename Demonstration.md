@@ -1,6 +1,6 @@
 ## HoneyPot
 
-The HoneyPot is a Digital Ocean Droplet that is directly on the internet with a routable IP address. Once configured, we immediately saw denials in /var/log/messages:
+The HoneyPot is a Digital Ocean Droplet that is directly on the internet with a routable IP address. Once configured, we immediately saw denials in `/var/log/messages`:
 
 ```
 Oct 15 15:27:26 luigi kernel: FINAL_REJECT: IN=eth0 OUT= MAC=76:db:31:2d:76:4c:cc:e1:7f:a8:17:f0:08:00 SRC=123.249.3.253 DST=67.205.131.5 LEN=40 TOS=0x00 
