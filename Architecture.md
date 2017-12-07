@@ -5,7 +5,7 @@ All of the hosts in my project run CentOS 7. However, the programs I wrote will 
 
 My solution consists of the following programs:
 
-On the HoneyPot, (3) programs are installed. `get_ips.sh` is run out cron every day at 3:00AM UTC time. This shell scripts takes all of the firewall denials in `/var/log/messages` and parses them to grab only the date, time and source IP of the attackers. This information is them written to a text file.
+On the HoneyPot, (3) programs are installed. `get_ips.sh` is run out cron every day at 3:00AM UTC time. This shell scripts takes all of the firewall denials in `/var/log/messages` and parses them to grab only the date, time and source IP of the attackers. This information is then written to a text file.
 
 The Python program `update_db.py` runs at 3:15AM UTC. It loads new IP's from the text file into a SQLite database.
 
