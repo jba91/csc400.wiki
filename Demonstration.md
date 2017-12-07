@@ -41,9 +41,4 @@ On the client, to see the IP's in the blacklist:
 # ipset list blacklist
 ```
 
-
-
-
-
-
-Next: [Conclusion](https://link-to-Conclusion)
+Next: [Conclusion](https://github.com/jba91/csc400/wiki/Conclusion)
