@@ -5,5 +5,5 @@
 * [Client Configuration](https://github.com/jba91/csc400/wiki/Client-Configuration)
 * [IPSet](https://github.com/jba91/csc400/wiki/IPSet)
 * [Demonstration](https://github.com/jba91/csc400/wiki/Demonstration)
-* [Conclusions](https://github.com/jba91/csc400/wiki/Conclusion)
+* [Conclusion](https://github.com/jba91/csc400/wiki/Conclusion)
 * [Progress Reports](https://github.com/jba91/csc400/wiki/Progress-Reports)
