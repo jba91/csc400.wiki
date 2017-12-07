@@ -1,13 +1,9 @@
 # Overview
-My Project originally was intended to compare the security of (3) different cloud providers - AWS, Azure and Digital Ocean. A web server(Apache) and also a SecureShell Honeypot (Cowrie) were installed on a Linux VM on each cloud provider and the data was analyzed. 
+My project originally was intended to compare the security of (3) different cloud providers - AWS, Azure and Digital Ocean. The Apache web server and the SSH HoneyPot Cowrie were installed on Linux VM's on each cloud provider and the data was analyzed. 
 
-After analyzing the results and seeing all of the hostile activity thrown at the VM's, I decided to use these HoneyPots as a way to harvest hostile IP addresses. After all, there were no DNS entries associated with these VM's. No one had any reason to access the Web Servers running on these hosts other than try to break into them. 
+After analyzing the results and seeing all of the hostile activity thrown at the VM's, I decided to use these HoneyPots as a way to harvest hostile IP addresses. There were no DNS entries associated with these VM's. No one had any reason to access the web servers running on these hosts other than try to break into them. 
 
-I changed the firewall configuration to block and log all inbound connections(except for me ssh'ing to port 45678 and administer the machines from a single IP - my cable modem. ) The IP addresses were then placed in a text file and made available to clients. 
-
-A python server using sockets was created to share the file to clients. Another Python client program was created to fetch the IP list from the server/HoneyPot.
-
-The clients then added new IP addresses to a local SQLite DB that fed into their own Firewalld configuration. Connections from these IP's would be immediately denied.
+I decided to create a database of hostile IP's and distribute it to clients who would then automatically deny traffic originating from these IP addresses. The programs I wrote serve as an *Intrusion Prevention System* suitable for any host running Linux and Firewalld (which is most modern Linux systems).
 
 # Use Cases
 
