@@ -24,6 +24,7 @@ and uncomment the following in /etc/sudoers(edit via /sbin/visudo)
 ## Lockdown access in /home/jba/.ssh/authorized_keys
 
 `$ chmod 700 /home/jba/.ssh/`
+
 `$ chmod 600 /home/jba/.ssh/authorized_keys`
 
 
