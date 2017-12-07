@@ -19,7 +19,22 @@ I added the following in /etc/crontab to generate a new list of hostile IP's at 
 00 03 * * * root /usr/local/sbin/get_ips.sh
 ```
 
+Once the new list is created, we load these values into a SQLite database. If the database does not exist, it is created. Otherwise, we open the existing database and add to it.
+```
+15 03 * * * root /usr/local/sbin/update_db.py
+```
 
+When `/usr/local/sbin/server.py` is executed, the HoneyPot listens on TCP port 55555 for incoming connections from clients. If a client connects, the SQLite database file is tranferred to the client.
+
+On the client side, `client.py` runs out of cron once a day and downloads the SQLite database:
+```
+00 06 * * * root /usr/local/sbin/client.py
+```
+
+At 6:30AM, the database file is opened and any new IP's are added to Firewalld for denial:
+```
+30 06 * * * root /usr/local/sbin/update_fw.py
+```
 
 
 
