@@ -41,5 +41,24 @@ Since we only allow ssh key authentication, we installed our ssh public keys on 
 
 `$ cat /home/jba/.ssh/authorized_keys`
 
-`sh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXlYljY4eKMqh2hFGzHFXhYmPAMq8YAy31tX29MIg9+YlqYZRT04oAoklSTiCZ855PRkBa3i9JqtL/nQbwazxpjnjJm+dVd+5eLsToqkGxT4MJKIvZ+i9e+Al4mSbDEjRC8ewSOiFjdwncbOEuv6EdEB5KJrrptqnd9LfJc++j+DCPEFSeWlFIo7mDrxT9rCVobFH8zgs/GULS3x0dtdwSV7NM27zggCw63j7hYvyT1ID21hhIvh4qb/wyZXSiw0b7TWDewZU43ZdSTp+cQBvvJ9NdcQnRqiDk1QHaajb0XH7XzIVKCgkGsXfYVc0wERLtp/Vwr2QCwwJOwA+jooZ7 jba@Frosty
+`sh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCXlYljY4eKMqh2hFGzHFXhYmPAMq8YAy31tX29MIg9+YlqYZRT04oAoklSTiCZ855PRkBa3i9JqtL/nQbwazxpjnjJm+dVd+5eLsToqkGxT4MJKIvZ+i9e+Al4mSbDEjRC8ewSOiFjdwncbOEuv6EdEB5KJrrptqnd9LfJc++j+DCPEFSeWlFIo7mDrxT9rCVobFH8zgs/GULS3x0dtdwSV7NM27zggCw63j7hYvyT1ID21hhIvh4qb/wyZXSiw0b7TWDewZU43ZdSTp+cQBvvJ9NdcQnRqiDk1QHaajb0XH7XzIVKCgkGsXfYVc0wERLtp/Vwr2QCwwJOwA+jooZ7 jba@Frosty`
+
+Note the permissions on the directory and ssh files:
+`$ ls -ld /home/jba/.ssh/
+drwx------ 2 jba jba 29 Oct  1 15:48 /home/jba/.ssh/`
+
+`$ ls -ld /home/jba/.ssh/authorized_keys 
+-rw------- 1 jba jba 392 Oct  1 15:48 /home/jba/.ssh/authorized_keys`
+
+Note that both files are owned by jba and cannot be read or modified by anyone else. The same process was repeated for user jba. To enable the changes I made to sshd, we need to restart sshd:
+
+`$ sudo systemctl restart sshd`
+
+## Installed Python3
+I did this on the Honeypot and for the clients
+`$ sudo yum -y groupinstall development
+$ sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
+$ sudo yum -y install python36u
+$ sudo yum -y install python36u-pip
+$ sudo yum -y install python36u-devel
 `
