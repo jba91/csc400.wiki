@@ -5,20 +5,20 @@
    *  Running cowrie proved to be a problem as the cowrie daemon died on a few occasions - I am assuming because of the activity performed by people logging into the honeypot. Also, the Azure VM appears to have been compromised. I am assuming it was done through cowrie as there is nothing else open to internet, only cowrie on port 22 Apache on port 80. Apache only serves up a simple HTML page so it is unlikely that was exploited. The Azure VM was the one compromised - when I checked the Azure console, it showed that the VM transferred 80GB worth of data over the last 8 hours! Also, I was unable to ssh into the server. I immediately shut it down and rebuilt it from scratch. At that point, I disabled cowrie on the other VM's as well and decided to just use the data captured up until that point.
 * Some important differences between how the cloud providers configure their VMs:
 * Digital Ocean has no packer filtering layer in front of the VM It is up to you to secure the host. The host also has a routeable IP address. In our case, 67.205.131.5.
-*         Azure also gives you a routable IP address (40.71.181.69) but provides a filtering layer between your vm and the internet.
+* Azure also gives you a routable IP address (40.71.181.69) but provides a filtering layer between your vm and the internet.
         * The AWS VM is accessed via a routable IP (54.210.92.8) but the actual VM has a non-routable IP addresses (172.31.30.231) with some kind of NAT (Network Address Translation) layer that protects your host. Interestingly, the AWS VM received more than double the HTTP traffic as the other two providers. This suggests that AWS IP's are a greater target than Digital Ocean or Azure.
 
 ### Change to my original mission
 
 *    After closely investigating the logs from the Cowrie honeypots, web server and firewall, I've decided to develop a solution for dynamically blocking hostile IP addresses. Since the honeypots are not advertised anywhere, any traffic to them can assumed to be hostile. That is, anyone trying to ssh into any of these VM's is trolling for a machine to break into.
-*     I have started writing a Python program that will monitor Firewalld rejections on a honeypot and communicate the offending IP's to a client. I am limiting myself to Linux clients only.
-*      A linux host running the Python client will be notified of a denial on the honeypot and then dynamically add a rule in its own Firewalld configuration to proactively block that IP.
+* I have started writing a Python program that will monitor Firewalld rejections on a honeypot and communicate the offending IP's to a client. I am limiting myself to Linux clients only.
+* A linux host running the Python client will be notified of a denial on the honeypot and then dynamically add a rule in its own Firewalld configuration to proactively block that IP.
 
- *    Analyze the Firewall logs
- *     Work on a python program
-  *         How can we authenticate the clients?
-  *         Use SSL for encrypted sessions?
- *  Use Python sockets for the communication between client and server?
+ * Analyze the Firewall logs
+ * work on a python program
+* * How can we authenticate the clients?
+* * Use SSL for encrypted sessions?
+* * Use Python sockets for the communication between client and server?
 
 
 
