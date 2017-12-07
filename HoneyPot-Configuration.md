@@ -1,0 +1,1 @@
+The HoneyPot is a vanilla CentOS7 installation installed on a Digital Ocean Droplet.
