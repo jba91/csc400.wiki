@@ -9,4 +9,4 @@ ipset add blacklist IPADDR
 
 The ipset feature of Firewalld allows us to block thousands of IP addresses with just one rule in iptables.
 
-Next: [IPSet notes](ipset page)
+Next: [IPSet notes](https://github.com/jba91/csc400/wiki/IPSet)
