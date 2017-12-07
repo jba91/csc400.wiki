@@ -1,4 +1,5 @@
-2017-Oct-14
+# 2017-Oct-14
+
 Response to Feedback
 
 If you've recently received specific feedback about some aspect of your project, provide details of how you've addressed it. Leave blank otherwise.
@@ -14,5 +15,6 @@ I have revised my proposal (see attached). Also, please see http://csc400.aliwal
 Your points are valid. However, I will not be looking only at the frequency of attacks but also the type of attacks and also their source. When creating the honeypots, I immediately noticed that two of the providers use non-routable IP's on the actual viirtual machines that I created:
 
 Digital Ocean
+
 `[jba@luigi ~]$ ifconfig eth0 | grep "inet "
         inet 67.205.131.5  netmask 255.255.240.0  broadcast 67.205.143.255`
