@@ -1,11 +1,11 @@
 ## 2017-Nov-15
    * created the shell script that gathers up all the hostile IP addresses from the firewalld log
-*        writes Month/Day/Time/IP address to /tmp/hostile_ip_list.txt
-*        shell script get_ips.sh
-*    created the Python server program that shares the list of hostile IP addresses
-*        this program runs on the HoneyPot host which gathers the hostile IP's
-*        the server listens on TCP port 55555
-*        clients connect using another Python program which downloads the file
+*  writes Month/Day/Time/IP address to /tmp/hostile_ip_list.txt
+*  shell script get_ips.sh
+*  created the Python server program that shares the list of hostile IP addresses
+*  this program runs on the HoneyPot host which gathers the hostile IP's
+*  the server listens on TCP port 55555
+*  clients connect using another Python program which downloads the file
 
 
 ## 2017-Nov-09
