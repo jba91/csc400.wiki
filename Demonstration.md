@@ -1,6 +1,6 @@
 ## HoneyPot
 
-The HoneyPot is a Digital Ocean Droplet that is directly on the internet with a routable IP address. Once configured, we immediately saw denials in `/var/log/messages`:
+The HoneyPot is a Digital Ocean Droplet that is directly on the internet with a routable IP address. Once configured, you could immediately see denials in `/var/log/messages`:
 
 ```
 Oct 15 15:27:26 luigi kernel: FINAL_REJECT: IN=eth0 OUT= MAC=76:db:31:2d:76:4c:cc:e1:7f:a8:17:f0:08:00 SRC=123.249.3.253 DST=67.205.131.5 LEN=40 TOS=0x00 
@@ -19,7 +19,7 @@ I added the following in /etc/crontab to generate a new list of hostile IP's at 
 00 03 * * * root /usr/local/sbin/get_ips.sh
 ```
 
-Once the new list is created, we load these values into a SQLite database. If the database does not exist, it is created. Otherwise, we open the existing database and add to it.
+Once the new list is created, I load these values into a SQLite database. If the database does not exist, it is created. Otherwise, we open the existing database and add to it.
 ```
 15 03 * * * root /usr/local/sbin/update_db.py
 ```
