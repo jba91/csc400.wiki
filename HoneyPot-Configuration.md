@@ -8,7 +8,7 @@ Use yum to apply all patches to CentOS:
 
 Use the Linux command useradd to create my user account and home directory
 
-`useradd Jonathan Aliwalas -m jba`
+`useradd -d /home/jba -c "Jonathan Aliwalas" -m jba`
 
 
 ## Installed my ssh public key in /home/jba/.ssh/authorized_keys
