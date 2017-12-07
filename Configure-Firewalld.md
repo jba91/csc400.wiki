@@ -23,7 +23,7 @@ $ sudo firewall-cmd --zone=public --list-services
 ```
 
 ## Allow ssh to port 45678
-Since we are running sshd on TCP port 45678, allow my cable modem and also the UNH network to access the HoneyPot: 
+Since we are running sshd on TCP port 45678, allow my Comcast cable modem and also the SCSU network to access the HoneyPot: 
 ```
 $ sudo firewall-cmd --permanent --zone=public --add-rich-rule 'rule family="ipv4" source address="73.4.70.15/32" port port="45678" protocol="tcp" accept'
 $ sudo firewall-cmd --permanent --zone=public --add-rich-rule 'rule family="ipv4" source address="149.152.0.0/16" port port="45678" protocol="tcp" accept'
