@@ -18,7 +18,7 @@
  *     Work on a python program
   *         How can we authenticate the clients?
   *         Use SSL for encrypted sessions?
-  *         Use Python sockets for the communication between client and server?
+ *  Use Python sockets for the communication between client and server?
 
 
 
