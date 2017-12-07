@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/jba91/csc400/master/dia1.png)
-
 My solution consists of the following programs:
 
 |   Host   | Program Name    | Function                                                    |
