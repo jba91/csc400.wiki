@@ -24,3 +24,4 @@ On the client side, `client.py` runs out of cron at 6:00AM daily. This Python pr
 | Client   | `client.py`     | Fetches latest SQLite DB from HoneyPot                      |
 | Client   | `update_fw.py`  | Reads DB/creates and applies iptables deny rules            |
 
+Next: [HoneyPot Configuration](https://github.com/jba91/csc400/wiki/HoneyPot)
