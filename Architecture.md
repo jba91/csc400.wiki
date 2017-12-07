@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/jba91/csc400/master/dia2.png)
+
 My solution consists of the following programs:
 
 |   Host   | Program Name    | Function                                                    |
@@ -9,4 +11,3 @@ My solution consists of the following programs:
 | Client   | `client.py`     | Fetches latest SQLite DB from HoneyPot                      |
 
 
-![](https://raw.githubusercontent.com/jba91/csc400/master/dia2.png)
