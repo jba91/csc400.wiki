@@ -27,7 +27,16 @@ and uncomment the following in /etc/sudoers(edit via /sbin/visudo)
 
 `$ chmod 600 /home/jba/.ssh/authorized_keys`
 
+## Disable root login and password authentication
+In /etc/sshd/sshd_config:
 
+`PermitRootLogin no
+ PasswordAuthentication no`
 
+## Change default ssh port
+For some security by obscurity I changed the default ssh TCP port:In /etc/ssh/sshd_config, we changed `Port 22` to `Port 45678`
 
-##  Disable root login in sshd
+## Configure ssh for each user
+Since we only allow ssh key authentication, we installed our ssh public keys on the honeypot. Public keys are installed in ~./ssh/authorized_keys
+
+`$`
