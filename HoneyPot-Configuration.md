@@ -56,9 +56,8 @@ Note that both files are owned by jba and cannot be read or modified by anyone e
 
 ## Installed Python3
 I did this on the Honeypot and for the clients
-`$ sudo yum -y groupinstall development
-$ sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
-$ sudo yum -y install python36u
-$ sudo yum -y install python36u-pip
-$ sudo yum -y install python36u-devel
-`
+`$ sudo yum -y groupinstall development`
+`$ sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm`
+`$ sudo yum -y install python36u`
+`$ sudo yum -y install python36u-pip`
+`$ sudo yum -y install python36u-devel`
