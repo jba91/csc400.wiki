@@ -83,4 +83,4 @@ We initially used the following method for blocking an IP address using Firewall
 ```
 We ended up using ipset instead of this method as it was much more robust. This approach is detailed on the [IPSet](link to ipset) page.
 
-Next: [Client Configuration]
+Next: [Client Configuration](https://github.com/jba91/csc400/wiki/Client-Configuration)
