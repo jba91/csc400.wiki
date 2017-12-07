@@ -16,16 +16,16 @@
 
  * Analyze the Firewall logs
  * work on a python program
-* * How can we authenticate the clients?
-* * Use SSL for encrypted sessions?
-* * Use Python sockets for the communication between client and server?
+ * How can we authenticate the clients?
+ * Use SSL for encrypted sessions?
+ * Use Python sockets for the communication between client and server?
 
 
 
 ## 2017-Oct-24
 
-*     Cowrie crashed on Digital Ocean and AWS
-*     analyzing logs
+*  Cowrie crashed on Digital Ocean and AWS
+*  analyzing logs
 
 
 ## 2017-Oct-22
